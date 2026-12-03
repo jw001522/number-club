@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793861336051,
+      "tag": "0000_spicy_the_initiative",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793867731489,
+      "tag": "0001_remarkable_mephistopheles",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795420069456,
+      "tag": "0002_guest_profile_retention",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "reviewedAt": "2026-11-05T06:45:47.436Z",
+  "players": [
+    {
+      "team": "OB",
+      "number": "54",
+      "name": "김영신",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "HT",
+      "number": "18",
+      "name": "선동열",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "LG",
+      "number": "41",
+      "name": "김용수",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "OB",
+      "number": "21",
+      "name": "박철순",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "SS",
+      "number": "22",
+      "name": "이만수",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "HH",
+      "number": "35",
+      "name": "장종훈",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "HH",
+      "number": "23",
+      "name": "정민철",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "HH",
+      "number": "21",
+      "name": "송진우",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "SS",
+      "number": "10",
+      "name": "양준혁",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "LT",
+      "number": "11",
+      "name": "최동원",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971"
+    },
+    {
+      "team": "HT",
+      "number": "7",
+      "name": "이종범",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971",
+      "photoUrl": "https://6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/person/middle/2025/93607.jpg",
+      "profileUrl": "https://www.koreabaseball.com/Record/Retire/Hitter.aspx?playerId=93607",
+      "photoVerifiedAt": "2026-11-05T06:50:01.727Z"
+    },
+    {
+      "team": "SK",
+      "number": "26",
+      "name": "박경완",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.ssglanders.com/media/news/detail?idx=17971",
+      "photoUrl": "https://6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/person/middle/2025/92809.jpg",
+      "profileUrl": "https://www.koreabaseball.com/Record/Retire/Hitter.aspx?playerId=92809",
+      "photoVerifiedAt": "2026-11-05T06:50:02.150Z"
+    },
+    {
+      "team": "SS",
+      "number": "36",
+      "name": "이승엽",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://samsunglions.com/history/history_2.asp"
+    },
+    {
+      "team": "LG",
+      "number": "9",
+      "name": "이병규",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.newsis.com/view/NISX20170620_0000017476"
+    },
+    {
+      "team": "LG",
+      "number": "33",
+      "name": "박용택",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://www.youtube.com/watch?v=QDUnNuc9a2c"
+    },
+    {
+      "team": "HH",
+      "number": "52",
+      "name": "김태균",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://m2.inews24.com/v/mrlted/1368285"
+    },
+    {
+      "team": "LT",
+      "number": "10",
+      "name": "이대호",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1006914476"
+    },
+    {
+      "team": "SS",
+      "number": "21",
+      "name": "오승환",
+      "retired": true,
+      "position": "영구결번",
+      "source": "https://imnews.imbc.com/replay/2025/nwdesk/article/6743221_36799.html",
+      "photoUrl": "https://6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/person/middle/2025/75421.jpg",
+      "profileUrl": "https://www.koreabaseball.com/Record/Retire/Pitcher.aspx?playerId=75421",
+      "photoVerifiedAt": "2026-11-05T06:50:03.425Z"
+    }
+  ]
+}
